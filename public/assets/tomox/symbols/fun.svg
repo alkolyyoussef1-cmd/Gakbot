@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="fn-yellow" cx="40%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#fff866"/>
+      <stop offset="65%" stop-color="#ffe119"/>
+      <stop offset="100%" stop-color="#f2be00"/>
+    </radialGradient>
+    <filter id="fn-sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#5e4000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#fn-sh)">
+    <circle cx="60" cy="60" r="46" fill="url(#fn-yellow)"/>
+    <text x="60" y="71" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="33" fill="#18122b" letter-spacing="1">FUN</text>
+    <circle cx="58" cy="40" r="2.6" fill="#18122b"/>
+    <circle cx="66" cy="40" r="2.6" fill="#18122b"/>
+  </g>
+</svg>

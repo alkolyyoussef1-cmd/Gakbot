@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="cl-leaf" cx="40%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#9dff66"/>
+      <stop offset="50%" stop-color="#22c445"/>
+      <stop offset="100%" stop-color="#0b6e24"/>
+    </radialGradient>
+    <filter id="cl-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#064518" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <g filter="url(#cl-shadow)">
+    <path d="M60 64 C58 82 50 96 42 105" fill="none" stroke="#188732" stroke-width="7" stroke-linecap="round"/>
+    <path d="M60 64 C58 82 50 96 42 105" fill="none" stroke="#7bff78" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <g stroke="#084f1a" stroke-width="2.2">
+      <path d="M60 58 C38 40 34 15 55 15 C59 15 60 22 60 24 C60 22 61 15 65 15 C86 15 82 40 60 58 Z" fill="url(#cl-leaf)"/>
+      <path d="M58 60 C40 82 15 86 15 65 C15 61 22 60 24 60 C22 60 15 59 15 55 C15 34 40 38 58 60 Z" fill="url(#cl-leaf)"/>
+      <path d="M62 60 C80 38 105 34 105 55 C105 59 98 60 96 60 C98 60 105 61 105 65 C105 86 80 82 62 60 Z" fill="url(#cl-leaf)"/>
+      <path d="M60 62 C79 79 82 100 66 100 C62 100 60 95 60 92 C60 95 58 100 54 100 C38 100 41 79 60 62 Z" fill="url(#cl-leaf)"/>
+    </g>
+    <circle cx="60" cy="60" r="8" fill="#ffe766" stroke="#a66800" stroke-width="2"/>
+    <circle cx="57" cy="57" r="2.2" fill="#fff"/>
+  </g>
+</svg>

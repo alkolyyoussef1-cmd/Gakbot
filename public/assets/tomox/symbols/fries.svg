@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="fr-box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4d5a"/>
+      <stop offset="100%" stop-color="#c41425"/>
+    </linearGradient>
+    <linearGradient id="fr-stick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff47a"/>
+      <stop offset="100%" stop-color="#eba000"/>
+    </linearGradient>
+    <filter id="fr-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#5e0d12" flood-opacity="0.33"/>
+    </filter>
+  </defs>
+  <g filter="url(#fr-shadow)">
+    <g fill="url(#fr-stick)" stroke="#a36500" stroke-width="1.9" stroke-linejoin="round">
+      <rect x="30" y="28" width="11" height="44" rx="3" transform="rotate(-14 35 50)"/>
+      <rect x="42" y="18" width="11" height="50" rx="3" transform="rotate(-6 47 42)"/>
+      <rect x="54" y="13" width="11" height="55" rx="3"/>
+      <rect x="66" y="19" width="11" height="49" rx="3" transform="rotate(7 71 44)"/>
+      <rect x="78" y="29" width="11" height="42" rx="3" transform="rotate(15 83 51)"/>
+    </g>
+    <path d="M24 50 C42 66 78 66 96 50 L87 101 C86 105 82 106 78 106 L42 106 C38 106 34 105 33 101 Z" fill="url(#fr-box)" stroke="#7a0a14" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Yellow heart matching reference screenshots -->
+    <path d="M60 95 C47 86 41 78 46 71 C50 66 57 68 60 73 C63 68 70 66 74 71 C79 78 73 86 60 95 Z" fill="#ffe135" stroke="#a66800" stroke-width="1.4"/>
+  </g>
+</svg>

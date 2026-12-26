@@ -1,0 +1,6 @@
+{
+  "name": "TOMOX FRUIT JACKPOT",
+  "description": "لعبة فواكه ترفيهية وتحديات ملكية مستقلة قابلة للدمج داخل تطبيق TOMOX CHAT بنظام نقاط افتراضية ولوحة ترتيب وإنجازات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

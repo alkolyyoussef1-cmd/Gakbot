@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bn-g1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#fff99e"/>
+      <stop offset="50%" stop-color="#ffe014"/>
+      <stop offset="100%" stop-color="#d49600"/>
+    </linearGradient>
+    <linearGradient id="bn-g2" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff07a"/>
+      <stop offset="60%" stop-color="#ffcc00"/>
+      <stop offset="100%" stop-color="#b87d00"/>
+    </linearGradient>
+    <filter id="bn-sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#5e3a00" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#bn-sh)">
+    <!-- Back banana -->
+    <path d="M72 20 C68 54 44 74 14 70 C10 70 10 76 16 79 C52 94 86 68 82 22 Z" fill="url(#bn-g2)" stroke="#915f00" stroke-width="2.2"/>
+    <!-- Front banana -->
+    <path d="M84 26 C88 64 62 96 22 92 C16 91 16 83 22 82 C54 78 72 54 74 24 Z" fill="url(#bn-g1)" stroke="#915f00" stroke-width="2.4"/>
+    <path d="M78 32 C76 60 58 81 30 85" fill="none" stroke="#fff9c4" stroke-width="4.5" stroke-linecap="round" opacity="0.78"/>
+    <!-- Shared brown stem -->
+    <path d="M70 18 L85 21 L84 12 C83 10 77 10 75 13 Z" fill="#6b421f" stroke="#42250c" stroke-width="1.6"/>
+    <ellipse cx="14" cy="74" rx="3.5" ry="4" fill="#6b421f"/>
+    <ellipse cx="19" cy="87" rx="3.8" ry="4.5" fill="#6b421f"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="lm-body" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fff88f"/>
+      <stop offset="52%" stop-color="#ffe014"/>
+      <stop offset="100%" stop-color="#d49b00"/>
+    </radialGradient>
+    <linearGradient id="lm-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7ef24d"/>
+      <stop offset="100%" stop-color="#198229"/>
+    </linearGradient>
+    <filter id="lm-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#6b4400" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#lm-shadow)">
+    <!-- Green leaf behind -->
+    <path d="M56 26 C72 10 92 14 96 29 C82 36 67 34 56 26 Z" fill="url(#lm-leaf)" stroke="#145a1e" stroke-width="2"/>
+    <!-- Whole lemon tilted -->
+    <path d="M22 44 C28 24 56 18 76 30 C92 40 94 64 78 80 C62 96 34 94 22 76 C16 66 14 54 22 44 Z" fill="url(#lm-body)" stroke="#9e6d00" stroke-width="2.4"/>
+    <ellipse cx="42" cy="40" rx="14" ry="7" transform="rotate(-24 42 40)" fill="#fff" opacity="0.55"/>
+    <circle cx="20" cy="46" r="4.5" fill="#ffd900" stroke="#9e6d00" stroke-width="1.8"/>
+    <!-- Fresh lemon slice in front right -->
+    <g transform="translate(76,74)">
+      <circle cx="0" cy="0" r="28" fill="#ffe119" stroke="#a67200" stroke-width="2.4"/>
+      <circle cx="0" cy="0" r="23" fill="#fffce0"/>
+      <g fill="#ffd214" stroke="#fffce0" stroke-width="2.2">
+        <path d="M0 0 L0 -20 A20 20 0 0 1 17 -10 Z"/>
+        <path d="M0 0 L17 -10 A20 20 0 0 1 17 10 Z"/>
+        <path d="M0 0 L17 10 A20 20 0 0 1 0 20 Z"/>
+        <path d="M0 0 L0 20 A20 20 0 0 1 -17 10 Z"/>
+        <path d="M0 0 L-17 10 A20 20 0 0 1 -17 -10 Z"/>
+        <path d="M0 0 L-17 -10 A20 20 0 0 1 0 -20 Z"/>
+      </g>
+      <circle cx="0" cy="0" r="3" fill="#fffce0"/>
+    </g>
+  </g>
+</svg>

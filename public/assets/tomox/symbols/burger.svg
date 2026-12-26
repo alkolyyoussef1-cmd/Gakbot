@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg-bun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd275"/>
+      <stop offset="55%" stop-color="#e8942a"/>
+      <stop offset="100%" stop-color="#b55d0c"/>
+    </linearGradient>
+    <linearGradient id="bg-patty" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#803d22"/>
+      <stop offset="100%" stop-color="#4a1f0f"/>
+    </linearGradient>
+    <filter id="bg-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#4a1f05" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <g filter="url(#bg-shadow)">
+    <rect x="20" y="79" width="80" height="17" rx="8.5" fill="url(#bg-bun)" stroke="#7d3f05" stroke-width="2.4"/>
+    <rect x="17" y="65" width="86" height="16" rx="8" fill="url(#bg-patty)" stroke="#331207" stroke-width="2.2"/>
+    <path d="M22 62 L98 62 L90 73 L74 67 L60 76 L45 66 L31 73 Z" fill="#ffd21f" stroke="#b07a00" stroke-width="1.8" stroke-linejoin="round"/>
+    <rect x="20" y="54" width="80" height="9" rx="4.5" fill="#e62929" stroke="#851111" stroke-width="1.8"/>
+    <path d="M16 53 C22 47 32 58 40 50 C48 44 54 58 62 50 C70 43 78 58 86 50 C94 44 100 54 104 51 C104 58 96 60 88 58 C78 60 66 59 58 58 C48 61 36 59 26 58 C20 59 15 57 16 53 Z" fill="#5ce03c" stroke="#1b7520" stroke-width="1.8"/>
+    <path d="M20 51 C20 26 40 20 60 20 C80 20 100 26 100 51 Z" fill="url(#bg-bun)" stroke="#7d3f05" stroke-width="2.4"/>
+    <ellipse cx="46" cy="31" rx="16" ry="5" transform="rotate(-12 46 31)" fill="#fff" opacity="0.38"/>
+    <g fill="#fff5cc" stroke="#9e6d1c" stroke-width="0.9">
+      <ellipse cx="42" cy="35" rx="3.2" ry="1.8" transform="rotate(-15 42 35)"/>
+      <ellipse cx="60" cy="30" rx="3.4" ry="1.8"/>
+      <ellipse cx="78" cy="36" rx="3.2" ry="1.8" transform="rotate(15 78 36)"/>
+      <ellipse cx="52" cy="42" rx="3" ry="1.6" transform="rotate(10 52 42)"/>
+      <ellipse cx="70" cy="43" rx="3" ry="1.6" transform="rotate(-10 70 43)"/>
+    </g>
+  </g>
+</svg>

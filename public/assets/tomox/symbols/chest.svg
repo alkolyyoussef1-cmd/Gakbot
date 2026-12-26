@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="tc-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b85ce6"/>
+      <stop offset="100%" stop-color="#4e1685"/>
+    </linearGradient>
+    <linearGradient id="tc-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff49e"/>
+      <stop offset="50%" stop-color="#ffbe1a"/>
+      <stop offset="100%" stop-color="#b86b00"/>
+    </linearGradient>
+    <filter id="tc-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#2c074f" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <g filter="url(#tc-shadow)">
+    <path d="M22 46 C22 25 38 20 60 20 C82 20 98 25 98 46 Z" fill="url(#tc-wood)" stroke="#2e0b54" stroke-width="2.5"/>
+    <ellipse cx="60" cy="48" rx="36" ry="9" fill="#ffe766" opacity="0.9"/>
+    <g fill="#ffcf33" stroke="#a66800" stroke-width="1.2">
+      <circle cx="44" cy="47" r="7"/><circle cx="60" cy="43" r="8"/><circle cx="76" cy="47" r="7"/>
+    </g>
+    <polygon points="60,34 68,46 60,52 52,46" fill="#ff47b8" stroke="#fff" stroke-width="1.2"/>
+    <rect x="20" y="50" width="80" height="48" rx="8" fill="url(#tc-wood)" stroke="#2e0b54" stroke-width="2.5"/>
+    <rect x="18" y="48" width="84" height="11" rx="4" fill="url(#tc-gold)" stroke="#8c4e00" stroke-width="2"/>
+    <rect x="28" y="58" width="9" height="40" fill="url(#tc-gold)" stroke="#8c4e00" stroke-width="1.5"/>
+    <rect x="83" y="58" width="9" height="40" fill="url(#tc-gold)" stroke="#8c4e00" stroke-width="1.5"/>
+    <rect x="18" y="88" width="84" height="10" rx="4" fill="url(#tc-gold)" stroke="#8c4e00" stroke-width="2"/>
+    <rect x="50" y="54" width="20" height="22" rx="5" fill="url(#tc-gold)" stroke="#8c4e00" stroke-width="2"/>
+    <circle cx="60" cy="63" r="3.5" fill="#4e1685"/>
+    <rect x="58.5" y="65" width="3" height="6" rx="1" fill="#4e1685"/>
+  </g>
+</svg>
